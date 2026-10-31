@@ -15,12 +15,12 @@
 >**from 3rd parameter disordered and not necessary.(-<> is one parameter)**  
 >>* **HEXtxt** must at 1st.  
 >>* **"input-file"** must at 2nd.  
->>* **-wenl <%llu::wenl_linecount>** can [wait every n line] with input an Enter.  
->>* **-wenlnnl <%llu::wenlnnl_linecount>** can [wait every n line not new line] with input an Enter and clear this Enter.  
+>>* **-wenl <%llu::wenl_linecount>** can \[wait every n line\] with input an Enter.  
+>>* **-wenlnnl <%llu::wenlnnl_linecount>** can \[wait every n line not new line\] with input an Enter and clear this Enter.  
 >>* **-end** auto quit this program.  
 >>* **-unend** not quit this program wait OS to exit.  
 >  
->**Parameters that override those further back.(Don't delete the created files)**  
+>**Parameters that override those further back.(Don't delete the created files)**
 >  
 >**output**  
 >>**~~+~~** Express cannot output characters.  
