@@ -1,18 +1,29 @@
-# HEXtxt
+# HEXtxt  
   
 #### **command:**  
-`gcc -std=c99 -O3 -pedantic-errors -Wall -Wextra -Werror -Wshadow -Wcast-qual -Wcast-align -Wwrite-strings -Wpointer-arith -Wstrict-prototypes -Wold-style-definition -Wnested-externs -Wcast-align -Wpointer-sign -Wmissing-prototypes -Wmissing-declarations -Wbad-function-cast -Wfloat-equal -Wundef -Wswitch-default -Woverlength-strings -Wswitch-enum HEXtxt.c -o HEXtxt.exe`  
+`gcc -std=c99 -O3 -pedantic-errors -Wall -Wextra -Werror -Wshadow -Wcast-qual -Wcast-align -Wwrite-strings -Wpointer-arith -Wstrict-prototypes -Wold-style-definition -Wnested-externs -Wpointer-sign -Wmissing-prototypes -Wmissing-declarations -Wbad-function-cast -Wfloat-equal -Wundef -Wswitch-enum -Wswitch-default -Woverlength-strings -s HEXtxt.c -o HEXtxt.exe`  
   
 ### Show input file in HEX on cmd.  
   
-\>>>HEXtxt <MemoryAddress::"input-file"> -wenl <%ulld::wenl_linecount> -wenlnnl <%ulld::wenlnnl_linecount> -to <MemoryAddress::"output-file> -end -unend"  
-
-#### **from 3rd parameter disordered and not necessary.**  
-* **HEXtxt** must at 1st.  
-* **"input-file"** must at 2nd.  
-* **-wenl <%ulld::wenl_linecount>** can [wait every n line] with input an Enter.  
-* **-wenlnnl <%ulld::wenlnnl_linecount>** can [wait every n line not new line] with input an Enter and clear this Enter.  
-* **-end** auto quit this program.  
-* **-unend** not quit this program wait OS to exit.  
+## Special command  
+>\>>>HEXtxt -h  
+>\>>>HEXtxt -v  
   
-### Maybe need use OS force to exit.  
+## Regular command  
+>\>>>HEXtxt <%s::"input-file"> -wenl <%ulld::wenl_linecount> -wenlnnl <%ulld::wenlnnl_linecount> -to <%s::"output-file"> -end -unend  
+>  
+>**from 3rd parameter disordered and not necessary.(-<> is one parameter)**  
+>>* **HEXtxt** must at 1st.  
+>>* **"input-file"** must at 2nd.  
+>>* **-wenl <%ulld::wenl_linecount>** can [wait every n line] with input an Enter.  
+>>* **-wenlnnl <%ulld::wenlnnl_linecount>** can [wait every n line not new line] with input an Enter and clear this Enter.  
+>>* **-end** auto quit this program.  
+>>* **-unend** not quit this program wait OS to exit.  
+>  
+>**Parameters that override those further back.**  
+>  
+>**output**  
+>>**~~+~~** Express cannot output characters.  
+>>**~~*~~** Express placeholder character.  
+>  
+>### Maybe need use OS force to exit.  
