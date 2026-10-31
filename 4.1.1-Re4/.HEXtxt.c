@@ -1,7 +1,7 @@
 #include<stdio.h>
 #include<string.h>
 #include<stdlib.h>
-#define version_num "004.000.000-Re004(All are Decimal)"
+#define version_num "004.001.001-Re004(All are Decimal)"
 int main(int input_num,char**chars)
 {
 	setvbuf(stdout,NULL,_IOFBF,65535);
