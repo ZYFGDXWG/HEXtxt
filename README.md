@@ -1,7 +1,7 @@
 # HEXtxt  
   
 #### **command:**  
-`gcc -std=c99 -O3 -pedantic-errors -Wall -Wextra -Werror -Wshadow -Wcast-qual -Wcast-align -Wwrite-strings -Wpointer-arith -Wstrict-prototypes -Wold-style-definition -Wnested-externs -Wpointer-sign -Wmissing-prototypes -Wmissing-declarations -Wbad-function-cast -Wfloat-equal -Wundef -Wswitch-enum -Wswitch-default -Woverlength-strings -Wunused-result -Wformat-security -Wformat-nonliteral -s -static .HEXtxt.c -o .HEXtxt.exe`  
+`gcc -std=c99 -O3 -pedantic-errors -Wall -Wextra -Werror -Wshadow -Wcast-qual -Wcast-align -Wwrite-strings -Wpointer-arith -Wstrict-prototypes -Wold-style-definition -Wnested-externs -Wpointer-sign -Wmissing-prototypes -Wmissing-declarations -Wbad-function-cast -Wfloat-equal -Wundef -Wswitch-enum -Wswitch-default -Woverlength-strings -Wunused-result -Wformat-security -Wformat-nonliteral -Wconversion -s -static .HEXtxt.c -o .HEXtxt.exe`  
   
 ### Show input file in HEX on cmd.  
 **The cmd.exe mast allow ANSI.**  
