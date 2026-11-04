@@ -41,7 +41,7 @@
 >>* **/end** auto exit this program.  
 >>* **/unend** (Default value)not exit this program wait OS to exit.  
 >  
->>**if <%zu::wenl_linecount> or <%zu::wenlnnl_linecount> or <%zu::rdln_linecount> not a %zu or 0 :equivalent to (size_t)-1.**  
+>>**if <%zu::wenl_linecount> or <%zu::wenlnnl_linecount> or <%zu::rdln_linecount> not a %zu and can't convert to %zu or 0:equivalent to (size_t)-1.**  
 >  
 >>**Parameter Override Table(The one in the back covers the one in front):**  
 >>>**/wenl** and **/wenlnnl**.  
