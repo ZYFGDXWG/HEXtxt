@@ -36,12 +36,12 @@
 >>* **/w** Overwrite.  
 >>* **/line** show DEC-line-num(from 0).  
 >>* **/unline** (Default value)no show DEC-line-num.  
->>* **/size=32b** (Default value on x86)forced use "%08zX" (if use **/line** also "%09zu") format.  
->>* **/size=64b** (Default value on x64)forced use "%016zX" (if use **/line** also "%020zu") format.  
+>>* **/size=32b** (Default value on x86)forced use "%08zX" (if use */line* also "%09zu") format.  
+>>* **/size=64b** (Default value on x64)forced use "%016zX" (if use */line* also "%020zu") format.  
 >>* **/end** auto exit this program.  
 >>* **/unend** (Default value)not exit this program wait OS to exit.  
 >  
->>**if <%zu::wenl_linecount> or <%zu::wenlnnl_linecount> or <%zu::rdln_linecount> not a %zu and can't convert to %zu or 0:equivalent to (size_t)-1.**  
+>>**if <%zu::wenl_linecount> or <%zu::wenlnnl_linecount> or <%zu::rdln_linecount> not a %zu and can't convert to %zu or 0:equivalent to *(size_t)-1*.**  
 >  
 >>**Parameter Override Table(The one in the back covers the one in front):**  
 >>>**/wenl** and **/wenlnnl**.  
@@ -51,7 +51,7 @@
 >>>**/end** and **/unend**.  
 >>>**/to** and **/to**.  
 >  
->**Output(These special characters in output-file are Space):**  
+>**Output(These special characters in output-file are *Space*):**  
 >>**~~+~~** Express cannot output characters.  
 >>**~~*~~** Express placeholder character.  
 >  
