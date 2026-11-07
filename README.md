@@ -1,4 +1,4 @@
-# HEXtxt  
+# HEXtxt(ISO C99)  
   
 #### **command:**  
 `gcc -std=c99 -O3 -pedantic-errors -Wall -Wextra -Werror -Wshadow -Wcast-qual -Wcast-align -Wwrite-strings -Wpointer-arith -Wstrict-prototypes -Wold-style-definition -Wnested-externs -Wpointer-sign -Wmissing-prototypes -Wmissing-declarations -Wbad-function-cast -Wfloat-equal -Wundef -Wswitch-enum -Wswitch-default -Woverlength-strings -Wunused-result -Wformat-security -Wformat-nonliteral -Wconversion -s -static .HEXtxt.c -o .HEXtxt.exe`  
@@ -12,7 +12,7 @@
 >>**\033[9m**  
 >>**\033[29m**  
 >>**\033[1A**  
->>**\033[34C**  
+>>**\033[%zuC**  
   
 ## Special command  
 >\>>>HEXtxt  
@@ -22,32 +22,38 @@
 >\>>>HEXtxt /version  
   
 ## Regular command  
->\>>>HEXtxt <%s::"input-file"> /wenl <%zu::wenl_linecount> /wenlnnl <%zu::wenlnnl_linecount> /rdln <%zu::rdln_linecount> /a /w /line /unline /size=32b /size=64b /to <%s::"output-file"> /end /unend  
+>\>>>HEXtxt FILE-input<%s::"input-file"> /wenl <%zu::wenl_linecount> /wenlnnl <%zu::wenlnnl_linecount> /wenlcvnl <%zu::wenlcvnl_linecount> /rdln <%zu::rdln_linecount> /a /w /line /unline /size=32b /size=64b /to <%s::"output-file"> /stdout /unstdout /end /unend  
 >  
->**char'/' and char'-' equivalent.**  
+>**char'/' and char'+' and char'-' equivalent.**  
 >  
->**From 3rd parameter disordered and not necessary.(/<> is one parameter)**  
+>**From 3rd parameter disordered and not necessary(/<> is one parameter).**  
 >>* **HEXtxt** must at 1st.  
->>* **"input-file"** must at 2nd.  
+>>* **FILE-input<%s::"input-file">** must at 2nd.  
 >>* **/wenl <%zu::wenl_linecount>** can \[wait every n<%zu::wenl_linecount> line\] with input an Enter.  
->>* **/wenlnnl <%zu::wenlnnl_linecount>** can \[wait every n<%zu::wenlnnl_linecount> line not new line\] with input an Enter and clear this Enter.  
+>>* **/wenlnnl <%zu::wenlnnl_linecount>** can \[wait every n<%zu::wenlnnl_linecount> line not new line\] with input an Enter(and clear this Enter).  
+>>* **/wenlcvnl <%zu::wenlcvnl_linecount>** can \[wait every n<%zu::wenlcvnl_linecount> line cover n<%zu::wenlcvnl_linecount> line\]with input an Enter.  
 >>* **/rdln <%zu::rdln_linecount>** can only \[read first n<%zu::rdln_linecount> line\].  
 >>* **/a** (Default value) Append.  
 >>* **/w** Overwrite.  
 >>* **/line** show DEC-line-num(from 0).  
 >>* **/unline** (Default value)no show DEC-line-num.  
->>* **/size=32b** (Default value on x86)forced use "%08zX" (if use */line* also "%09zu") format.  
+>>* **/size=32b** (Default value on x86)forced use "%08zX" (if use */line* also "%09zu") format(on x64 no format guaranteed).  
 >>* **/size=64b** (Default value on x64)forced use "%016zX" (if use */line* also "%020zu") format.  
+>>* **/to <%s::"output-file">** (Default value is not output).  
+>>* **/stdout** (Default value)printf to stdout.  
+>>* **/unstdout** not printf to stdout.  
 >>* **/end** auto exit this program.  
 >>* **/unend** (Default value)not exit this program wait OS to exit.  
 >  
+>>**if <%zu::wenlcvnl_linecount> not a %zu and can't convert to %zu:equivalent to *0*.**  
 >>**if <%zu::wenl_linecount> or <%zu::wenlnnl_linecount> or <%zu::rdln_linecount> not a %zu and can't convert to %zu or 0:equivalent to *(size_t)-1*.**  
 >  
 >>**Parameter Override Table(The one in the back covers the one in front):**  
->>>**/wenl** and **/wenlnnl**.  
+>>>**/wenl** and **/wenlnnl** and **/wenlcvnl**.  
 >>>**/a** and **/w**.  
 >>>**/line** and **/unline**.  
 >>>**/size=32b** and **/size=64b**.  
+>>>**/stdout** and **/unstdout**.  
 >>>**/end** and **/unend**.  
 >>>**/to** and **/to**.  
 >  
@@ -56,5 +62,6 @@
 >>**~~*~~** Express placeholder character.  
 >  
 >**Must not turn up any EOF in stdin.**  
+>**Invisible content will be optimized.**  
 >  
 >### Maybe need use OS force to exit.  
