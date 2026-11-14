@@ -58,7 +58,7 @@
 >>>**/end** and **/unend**.  
 >>>**/to** and **/to**.  
 >  
->**\<Exit-command\>**:`END <Enter>`.  
+>>**Exit-command**:`END<Enter>`.  
 >  
 >**Output(These special characters in output-file are *Space*):**  
 >>**~~+~~** Express cannot output characters.  
