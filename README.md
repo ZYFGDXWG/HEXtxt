@@ -7,6 +7,7 @@
 **The cmd.exe must allow ANSI.**  
 >Least:  
 >>**\033[0m**  
+>>**\033[2K**  
 >>**\033[38;2**  
 >>**\033[48;2**  
 >>**\033[9m**  
@@ -15,23 +16,23 @@
 >>**\033[%zuC**  
   
 ## Special command  
->\>>>HEXtxt  
->\>>>HEXtxt /h  
->\>>>HEXtxt /v  
->\>>>HEXtxt /help  
->\>>>HEXtxt /version  
+>\>>>.HEXtxt  
+>\>>>.HEXtxt /h  
+>\>>>.HEXtxt /v  
+>\>>>.HEXtxt /help  
+>\>>>.HEXtxt /version  
   
 ## Regular command  
->\>>>HEXtxt FILE-input<%s::"input-file"> /wenl <%zu::wenl_linecount> /wenlnnl <%zu::wenlnnl_linecount> /wenlcvnl <%zu::wenlcvnl_linecount> /rdln <%zu::rdln_linecount> /a /w /line /unline /size=32b /size=64b /to <%s::"output-file"> /stdout /unstdout /end /unend  
+>\>>>.HEXtxt FILE-input<%s::"input-file"> /wenl <%zu::wenl_linecount> /wenlnnl <%zu::wenlnnl_linecount> /wenlcvnl <%zu::wenlcvnl_linecount> /rdln <%zu::rdln_linecount> /a /w /line /unline /size=32b /size=64b /to <%s::"output-file"> /stdout /unstdout /end /unend  
 >  
 >**char'/' and char'+' and char'-' equivalent.**  
 >  
 >**From 3rd parameter disordered and not necessary(/<> is one parameter).**  
->>* **HEXtxt** must at 1st.  
+>>* **.HEXtxt** must at 1st.  
 >>* **FILE-input<%s::"input-file">** must at 2nd.  
->>* **/wenl <%zu::wenl_linecount>** can \[wait every n<%zu::wenl_linecount> line\] with input an Enter.  
->>* **/wenlnnl <%zu::wenlnnl_linecount>** can \[wait every n<%zu::wenlnnl_linecount> line not new line\] with input an Enter(and clear this Enter).  
->>* **/wenlcvnl <%zu::wenlcvnl_linecount>** can \[wait every n<%zu::wenlcvnl_linecount> line cover n<%zu::wenlcvnl_linecount> line\]with input an Enter.  
+>>* **/wenl <%zu::wenl_linecount>** can \[wait every n<%zu::wenl_linecount> line\] with input an `Enter`.  
+>>* **/wenlnnl <%zu::wenlnnl_linecount>** can \[wait every n<%zu::wenlnnl_linecount> line not new line\] with input an `Enter`(and clear this `Enter`).  
+>>* **/wenlcvnl <%zu::wenlcvnl_linecount>** can \[wait every n<%zu::wenlcvnl_linecount> line cover n<%zu::wenlcvnl_linecount> line\] with input an `Enter`.  
 >>* **/rdln <%zu::rdln_linecount>** can only \[read first n<%zu::rdln_linecount> line\].  
 >>* **/a** (Default value) Append.  
 >>* **/w** Overwrite.  
@@ -43,7 +44,7 @@
 >>* **/stdout** (Default value)printf to stdout.  
 >>* **/unstdout** not printf to stdout.  
 >>* **/end** auto exit this program.  
->>* **/unend** (Default value)not exit this program wait OS to exit.  
+>>* **/unend** (Default value)not exit this program wait **Exit-command** or OS to exit.  
 >  
 >>**if <%zu::wenlcvnl_linecount> not a %zu and can't convert to %zu:equivalent to *0*.**  
 >>**if <%zu::wenl_linecount> or <%zu::wenlnnl_linecount> or <%zu::rdln_linecount> not a %zu and can't convert to %zu or 0:equivalent to *(size_t)-1*.**  
@@ -56,6 +57,8 @@
 >>>**/stdout** and **/unstdout**.  
 >>>**/end** and **/unend**.  
 >>>**/to** and **/to**.  
+>  
+>**\<Exit-command\>**:`END <Enter>`.  
 >  
 >**Output(These special characters in output-file are *Space*):**  
 >>**~~+~~** Express cannot output characters.  
