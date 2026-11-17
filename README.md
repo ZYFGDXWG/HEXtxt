@@ -40,7 +40,7 @@
 >>* **/unline** (Default value)no show DEC-line-num.  
 >>* **/size=32b** (Default value on x86)forced use "%08zX" (if use */line* also "%09zu") format(on x64 no format guaranteed).  
 >>* **/size=64b** (Default value on x64)forced use "%016zX" (if use */line* also "%020zu") format.  
->>* **/to <%s::"output-file">** (Default value is not output).  
+>>* **/to <%s::"output-file">** Default value is \"\" express not output to file.  
 >>* **/stdout** (Default value)printf to stdout.  
 >>* **/unstdout** not printf to stdout.  
 >>* **/end** auto exit this program.  
